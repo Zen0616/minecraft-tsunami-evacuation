@@ -1,0 +1,52 @@
+【卒業研究版について】
+古賀然太が一部を改変（操作ルーム設置、コメリの外観修正、初期位置の調整等）。
+動作確認環境はMinecraft Java Edition 26.3です。以下の1.21.4と約67MBは提供時の情報です。
+再配布時は本説明文を必ず添えてください。
+
+【提供元の説明文】
+05 九十九里町 片貝 マイクラワールド（Java版）　説明と使い方の条件
+渡した先: 東京情報大学 卒業研究　／　渡した人: 株式会社EN'YO
+
+■ 1. 中身
+・九十九里町 片貝のまちを、公開されている地図データからブロックに置き換えたワールド
+・範囲: 東西 約5.0km × 南北 約3.3km（北緯35.522〜35.552・東経140.415〜140.470）。1ブロック＝約1m
+・形式: Minecraft Java版 1.21.4（zip・約67MB）。統合版・教育版では開けない
+・実際のまちと違う所がある。測量・工事・避難の判断には使わない
+  避難の情報は 九十九里町ハザードマップ https://kujukuri.sanshin-hazard-map.jp/ で確かめる
+
+■ 2. 使ってよいこと（連絡はいらない）
+・卒業研究、授業、学会やゼミでの発表、防災教育
+・ワールドの改変（建物を足す、水を流す、MOD を入れて動かす など）
+・画面の写真や動画を、論文・スライド・ポスターに載せること
+・動画を YouTube や SNS で公開すること（無料で見られる形で）
+・ワールドのデータを人に配る、ネットで公開すること（改変したものも同じ。この説明文も一緒に渡す）
+・大学の広報、オープンキャンパス、企業との共同の企画で、研究の紹介として使うこと（宣伝になる使い方は 3. を見る）
+
+■ 3. しないこと
+・商品、サービス、団体などの宣伝に使う（Minecraft の公式ルールで、事前の書面での許可が要る）
+・Minecraft のゲーム本体や、MOD を組み込んだゲーム本体を配る
+・Minecraft、Mojang、Microsoft の公式のもの、または認められたもののように見せる
+
+■ 4. 論文・発表・動画に入れる表示（そのまま写して使える）
+----------------------------------------
+ワールドデータ　提供・制作統括: 株式会社EN'YO／変換・制作: 福島学
+国土地理院のデータを加工して作成
+地図データ © OpenStreetMap contributors（ODbL 1.0）https://www.openstreetmap.org/copyright
+本データは Mojang および Microsoft の承認を得たものではなく、公式のものではありません。
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+----------------------------------------
+・スライドで場所が足りない時は、最後の1枚にまとめて載せてよい
+・自分で変えた時は「〇〇が一部を改変」と書き足す
+
+■ 5. もとになるルール（リンク）
+・Minecraft 利用ガイドライン（英語） https://www.minecraft.net/en-us/usage-guidelines
+・Minecraft 使用許諾契約 EULA（英語） https://www.minecraft.net/en-us/eula
+・OpenStreetMap の著作権とライセンス（日本語） https://www.openstreetmap.org/copyright?locale=ja
+・国土地理院コンテンツ利用規約 https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html
+この説明文と、上のルールや元データの利用条件が食い違う時は、上のルールと利用条件に従う
+※ 九十九里町ハザードマップの図は、町が編集・加工・複製を禁止している。論文に載せたい時は町へ問い合わせる
+
+■ 6. 問い合わせ
+このワールドの提供と問い合わせの窓口は 株式会社EN'YO（Mojang・Microsoft ではない） https://enyo-inc.com/contact-minecraft.html
+
+Minecraft は Mojang Synergies AB の商標です
